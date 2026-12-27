@@ -1,5 +1,7 @@
 <p align="center"><a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=exia-koreader"><img src="assets/header.png" alt="Exia for KOReader"></a></p>
 
+<p align="center">KOReader manga plugin for Kindle, Kobo, PocketBook, Boox and reMarkable</p>
+
 <p align="center">
   <a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=exia-koreader#download"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/get-exia-dark.svg"><img src="assets/get-exia-light.svg" height="56" alt="Get Exia"></picture></a>
   <a href="https://projectexia.com/downloads/exia-for-koreader.zip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-dark.svg"><img src="assets/download-light.svg" height="56" alt="Download"></picture></a>
